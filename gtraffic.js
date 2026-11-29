@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         TienMinh
+// @name         HoangTienMinh
 // @namespace    https://gtraffic.io/
 // @version      1.0.14
 // @description  Gaytraffic
