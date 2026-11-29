@@ -1,1 +1,1 @@
-# javascriptbypass
+# shortlink-bypasser
